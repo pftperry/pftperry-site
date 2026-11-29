@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T01:44:37.004Z",
+  "lastUpdated": "2026-11-29T09:35:11.219Z",
   "days": {
     "2026-09-01": {
       "txCount": 9599,
@@ -8369,8 +8369,8 @@
       "lastSeq": 8450901
     },
     "2026-11-29": {
-      "txCount": 752,
-      "activeWallets": 32,
+      "txCount": 3931,
+      "activeWallets": 37,
       "walletAddresses": [
         "rQGazed6jKB3eiezJrsTCQJKBNk3z9fsdV",
         "rhwctfcNhzJVbVARE1WvgoVXWYE9yN469c",
@@ -8403,24 +8403,30 @@
         "r4n7ukdxBmrwXDjK4cmbKkyrups6AFrWR5",
         "rDVhw21fhz5g93zTAX9TWc5VgyTBzHxrDp",
         "rBjYkJC29yiREjyD29ayy5x5UG1FaJiti7",
-        "r93m1F34bY2FUELskbUou5LaMcaYX4BQK1"
+        "r93m1F34bY2FUELskbUou5LaMcaYX4BQK1",
+        "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS",
+        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf",
+        "rKbEFHVAQ5JM2LTyrbYUr4cvSUcDKLzXqF",
+        "rLgKzuB91VJU37Sw2G4xX8KSDMYN9YMmbA",
+        "r9EW7NSeTQM5BusgPuJaZuoqhRXfLjrCsE"
       ],
       "txTypeDistribution": {
-        "Payment": 617,
-        "NFTokenMint": 82,
-        "NFTokenBurn": 53
+        "Payment": 3163,
+        "NFTokenMint": 465,
+        "NFTokenBurn": 302,
+        "UNLModify": 1
       },
       "hourlyTxCounts": [
         451,
-        301,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        395,
+        399,
+        402,
+        378,
+        403,
+        445,
+        398,
+        427,
+        233,
         0,
         0,
         0,
@@ -8438,9 +8444,9 @@
       ],
       "tps": 0.09,
       "avgFee": "0.00001000",
-      "nodeCount": 65,
+      "nodeCount": 64,
       "validatorCount": 65,
-      "lastSeq": 8456961
+      "lastSeq": 8466285
     }
   },
   "firstSeen": {
@@ -13043,6 +13049,8 @@
     "rhNAzR3JTQrainzxACRd9h3aGDXgtsKTxv": "2026-11-28",
     "rhwctfcNhzJVbVARE1WvgoVXWYE9yN469c": "2026-11-29",
     "rMUVU94dXfLLer5ACiy7MgRzDsAG3iHuPk": "2026-11-29",
-    "rJ1iyJwxgeEsSCzsCxdBf7xFEhmwQJaaQY": "2026-11-29"
+    "rJ1iyJwxgeEsSCzsCxdBf7xFEhmwQJaaQY": "2026-11-29",
+    "rLgKzuB91VJU37Sw2G4xX8KSDMYN9YMmbA": "2026-11-29",
+    "r9EW7NSeTQM5BusgPuJaZuoqhRXfLjrCsE": "2026-11-29"
   }
 }
