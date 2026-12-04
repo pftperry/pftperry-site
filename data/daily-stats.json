@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T07:26:18.379Z",
+  "lastUpdated": "2026-12-04T16:11:16.895Z",
   "days": {
     "2026-09-04": {
       "txCount": 9366,
@@ -8326,8 +8326,8 @@
       "lastSeq": 8551461
     },
     "2026-12-04": {
-      "txCount": 247,
-      "activeWallets": 30,
+      "txCount": 3856,
+      "activeWallets": 40,
       "walletAddresses": [
         "rLGMkaUiQ82wya4RU9szHSeLGq9sedhLLF",
         "rUC44cd8H8gevpnvdeKPkUprQpfEReRBgq",
@@ -8358,12 +8358,22 @@
         "rKaLnJtGLZviMgQjqRdZJ61AJR6vAhKPSh",
         "rDtvuTcuux6JMcqsRjzrK6FJkLjzBQ83k2",
         "rCcJ6iMzXf9JM3Xt2UqN9dEP5xtpVac3R",
-        "rNC7tq9d53a6F4vJSg4CmCkqWJFhmNX5Zu"
+        "rNC7tq9d53a6F4vJSg4CmCkqWJFhmNX5Zu",
+        "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
+        "rwdm72S9YVKkZjeADKU2bbUMuY4vPnSfH7",
+        "rJ7fDGECo1nAtvKZSyM3ZxCmyCAYZQHDdj",
+        "raKxGHWULjdrTK6QGFFku8ejdMxswmNioi",
+        "rBzV27aYoDSYXH1pu63y4zeE4nwZVes66R",
+        "rD5VfiDKuRgfqtat1kEa6DXQjQGvD8chr9",
+        "rfLJ4ZRnqmGFLAcMvCD56nKGbjpdTJmMqo",
+        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf",
+        "rBTYXwQofjJraScghrzt9CUHCa1gzUxknC",
+        "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS"
       ],
       "txTypeDistribution": {
-        "Payment": 200,
-        "NFTokenBurn": 24,
-        "NFTokenMint": 23
+        "Payment": 3119,
+        "NFTokenBurn": 344,
+        "NFTokenMint": 393
       },
       "hourlyTxCounts": [
         0,
@@ -8373,16 +8383,16 @@
         0,
         0,
         57,
-        190,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        416,
+        406,
+        418,
+        412,
+        422,
+        414,
+        407,
+        401,
+        422,
+        81,
         0,
         0,
         0,
@@ -8395,7 +8405,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 62,
       "validatorCount": 57,
-      "lastSeq": 8606476
+      "lastSeq": 8616860
     }
   },
   "firstSeen": {
@@ -13076,6 +13086,10 @@
     "rn2JzRaqbS2qKPXm78cLCxcZE38MJcdshV": "2026-12-04",
     "rKaLnJtGLZviMgQjqRdZJ61AJR6vAhKPSh": "2026-12-04",
     "rCcJ6iMzXf9JM3Xt2UqN9dEP5xtpVac3R": "2026-12-04",
-    "rNC7tq9d53a6F4vJSg4CmCkqWJFhmNX5Zu": "2026-12-04"
+    "rNC7tq9d53a6F4vJSg4CmCkqWJFhmNX5Zu": "2026-12-04",
+    "rJ7fDGECo1nAtvKZSyM3ZxCmyCAYZQHDdj": "2026-12-04",
+    "raKxGHWULjdrTK6QGFFku8ejdMxswmNioi": "2026-12-04",
+    "rBzV27aYoDSYXH1pu63y4zeE4nwZVes66R": "2026-12-04",
+    "rD5VfiDKuRgfqtat1kEa6DXQjQGvD8chr9": "2026-12-04"
   }
 }
