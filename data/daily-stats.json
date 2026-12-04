@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T16:11:16.895Z",
+  "lastUpdated": "2026-12-04T23:23:06.917Z",
   "days": {
     "2026-09-04": {
       "txCount": 9366,
@@ -8326,8 +8326,8 @@
       "lastSeq": 8551461
     },
     "2026-12-04": {
-      "txCount": 3856,
-      "activeWallets": 40,
+      "txCount": 6746,
+      "activeWallets": 47,
       "walletAddresses": [
         "rLGMkaUiQ82wya4RU9szHSeLGq9sedhLLF",
         "rUC44cd8H8gevpnvdeKPkUprQpfEReRBgq",
@@ -8368,12 +8368,19 @@
         "rfLJ4ZRnqmGFLAcMvCD56nKGbjpdTJmMqo",
         "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf",
         "rBTYXwQofjJraScghrzt9CUHCa1gzUxknC",
-        "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS"
+        "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS",
+        "rPo8GkCA9YMKzuJGTHbj11kdVfPqSJHxNx",
+        "ranJC3MBkX8VzpYMTHg1HxSVzHFc3BmH2J",
+        "rBW6ZWg9pxivPkJdxQCjtXAK33Uo9LLkK",
+        "rhTLTo9KZ3GemmTNqhGSDqo1DbKTrBDa6c",
+        "ruaL85ozo4Uj7VBQiHrSUdT5SXZCQNgo7",
+        "rBu7cvgu2DUkxLBcYQHggCcR3vHgM5LBkD",
+        "rBDzNcsNYMFYBZxiiQ3XUBxvWV4Ejk5YEA"
       ],
       "txTypeDistribution": {
-        "Payment": 3119,
-        "NFTokenBurn": 344,
-        "NFTokenMint": 393
+        "Payment": 5472,
+        "NFTokenBurn": 559,
+        "NFTokenMint": 715
       },
       "hourlyTxCounts": [
         0,
@@ -8392,20 +8399,20 @@
         407,
         401,
         422,
-        81,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        408,
+        410,
+        413,
+        412,
+        394,
+        404,
+        394,
+        136
       ],
       "tps": 0.09,
       "avgFee": "0.00001000",
       "nodeCount": 62,
       "validatorCount": 57,
-      "lastSeq": 8616860
+      "lastSeq": 8625431
     }
   },
   "firstSeen": {
@@ -13090,6 +13097,12 @@
     "rJ7fDGECo1nAtvKZSyM3ZxCmyCAYZQHDdj": "2026-12-04",
     "raKxGHWULjdrTK6QGFFku8ejdMxswmNioi": "2026-12-04",
     "rBzV27aYoDSYXH1pu63y4zeE4nwZVes66R": "2026-12-04",
-    "rD5VfiDKuRgfqtat1kEa6DXQjQGvD8chr9": "2026-12-04"
+    "rD5VfiDKuRgfqtat1kEa6DXQjQGvD8chr9": "2026-12-04",
+    "ranJC3MBkX8VzpYMTHg1HxSVzHFc3BmH2J": "2026-12-04",
+    "rBW6ZWg9pxivPkJdxQCjtXAK33Uo9LLkK": "2026-12-04",
+    "rhTLTo9KZ3GemmTNqhGSDqo1DbKTrBDa6c": "2026-12-04",
+    "ruaL85ozo4Uj7VBQiHrSUdT5SXZCQNgo7": "2026-12-04",
+    "rBu7cvgu2DUkxLBcYQHggCcR3vHgM5LBkD": "2026-12-04",
+    "rBDzNcsNYMFYBZxiiQ3XUBxvWV4Ejk5YEA": "2026-12-04"
   }
 }
