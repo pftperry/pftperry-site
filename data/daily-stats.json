@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T02:51:20.661Z",
+  "lastUpdated": "2026-12-06T11:03:41.726Z",
   "days": {
     "2026-09-06": {
       "txCount": 9507,
@@ -8328,8 +8328,8 @@
       "lastSeq": 8651880
     },
     "2026-12-06": {
-      "txCount": 1169,
-      "activeWallets": 36,
+      "txCount": 4469,
+      "activeWallets": 42,
       "walletAddresses": [
         "rnvHHUtKWtRabXSReSqwXMN3JpxNzD6JLt",
         "rBW6ZWg9pxivPkJdxQCjtXAK33Uo9LLkK",
@@ -8366,26 +8366,32 @@
         "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS",
         "rwdm72S9YVKkZjeADKU2bbUMuY4vPnSfH7",
         "rLGkWmY4CNTCWJhSDqwkExfS6ZysuBUvwN",
-        "rDVq9Tv2iWrwotFsMj4YGd9DodYKSdL3As"
+        "rDVq9Tv2iWrwotFsMj4YGd9DodYKSdL3As",
+        "raL87g89wDhmHpnEfegiNd9NWJ1MD5CJEg",
+        "r4XLZKYK63z4zW8ttKzgy8NVW1Noa1pRwj",
+        "rfTgTASdTUVcuUpVPiutiBMkVXtLA6uU6V",
+        "rg3j9svJBefRFEbvuAFrJ42jJM46x4BVF",
+        "rGdnAfuv14jw3hp7hCgV2TxSd58aYtkyWm",
+        "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o"
       ],
       "txTypeDistribution": {
-        "Payment": 939,
-        "NFTokenMint": 130,
-        "NFTokenBurn": 100
+        "Payment": 3571,
+        "NFTokenMint": 532,
+        "NFTokenBurn": 366
       },
       "hourlyTxCounts": [
         414,
         409,
-        346,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        411,
+        418,
+        394,
+        432,
+        407,
+        407,
+        371,
+        402,
+        380,
+        24,
         0,
         0,
         0,
@@ -8402,8 +8408,8 @@
       "tps": 0.09,
       "avgFee": "0.00001000",
       "nodeCount": 61,
-      "validatorCount": 57,
-      "lastSeq": 8658098
+      "validatorCount": 56,
+      "lastSeq": 8667861
     }
   },
   "firstSeen": {
@@ -13114,6 +13120,11 @@
     "rhbxPxSKeEFvf1k33nAB2pqthS2nGX57qS": "2026-12-06",
     "raPf9vf22NDqYEtfkFVZ2YwyTddcLGguhL": "2026-12-06",
     "rLGkWmY4CNTCWJhSDqwkExfS6ZysuBUvwN": "2026-12-06",
-    "rDVq9Tv2iWrwotFsMj4YGd9DodYKSdL3As": "2026-12-06"
+    "rDVq9Tv2iWrwotFsMj4YGd9DodYKSdL3As": "2026-12-06",
+    "raL87g89wDhmHpnEfegiNd9NWJ1MD5CJEg": "2026-12-06",
+    "rfTgTASdTUVcuUpVPiutiBMkVXtLA6uU6V": "2026-12-06",
+    "rg3j9svJBefRFEbvuAFrJ42jJM46x4BVF": "2026-12-06",
+    "rGdnAfuv14jw3hp7hCgV2TxSd58aYtkyWm": "2026-12-06",
+    "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o": "2026-12-06"
   }
 }
