@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T11:03:41.726Z",
+  "lastUpdated": "2026-12-06T19:26:14.552Z",
   "days": {
     "2026-09-06": {
       "txCount": 9507,
@@ -8328,8 +8328,8 @@
       "lastSeq": 8651880
     },
     "2026-12-06": {
-      "txCount": 4469,
-      "activeWallets": 42,
+      "txCount": 7807,
+      "activeWallets": 74,
       "walletAddresses": [
         "rnvHHUtKWtRabXSReSqwXMN3JpxNzD6JLt",
         "rBW6ZWg9pxivPkJdxQCjtXAK33Uo9LLkK",
@@ -8372,12 +8372,44 @@
         "rfTgTASdTUVcuUpVPiutiBMkVXtLA6uU6V",
         "rg3j9svJBefRFEbvuAFrJ42jJM46x4BVF",
         "rGdnAfuv14jw3hp7hCgV2TxSd58aYtkyWm",
-        "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o"
+        "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o",
+        "rLbQmhyC3GkUbBj7jdN2hbiXnUs3GazVSu",
+        "rsS2Y6CK9dz9dVFjJvRyD2gBdoLPqjaXRZ",
+        "rLCW2vQ7mxPTggdTNWK2ZorH9KqrdS8k9y",
+        "rGBKxoTcavpfEso7ASRELZAMcCMqKa8oFk",
+        "rKt4peDozpRW9zdYGiTZC54DSNU3Af6pQE",
+        "rJNwqDPKSkbqDPNoNxbW6C3KCS84ZaQc96",
+        "rKddMw1hqMGwfgJvzjbWQHtBQT8hDcZNCP",
+        "rhczhWeG3eSohzcH5jw8m8Ynca9cgH4eZm",
+        "rKZ9SVg1z764ABrLQ3Q1Dh5PPR7gM1z4Df",
+        "rBDbRYd8H7gB6mdNTRssgNvsw8Z6c4riDb",
+        "rD9LaW5h5AeGoHsPARWNegfZs3XpeNrv9w",
+        "rJNBxuus1TjCq3pikYUsKUXXwyBsJqQAt9",
+        "rscWPz4aA4GtQKH5tYvVFwteiSSjTjounC",
+        "rs3YdBLJHFGhcPKtbMwQgkbrpo1YjyajTP",
+        "rhwiJxkiTkxTC65MrmLG7WiUkbiCyw2TaE",
+        "rPrV3LvaJSf6biS17EEJeZEF6VCQrKtAMz",
+        "rfN3nNC3E5YbhQHZxBPaS2s3oAUMPbYUC3",
+        "raLUvYnvvDh1vJMvBsfkQ2ZmDDwXAQyy2R",
+        "rN6NtUHFhNdE8RSHBjGnnpVwBCFh5dLDye",
+        "rhrHKKLmnkKcbEngboePZTEapodfagaqmq",
+        "rar7o6NAgW7mPAAAvPpqarwfqZJCM4Anoh",
+        "rBff21ix7w9ChSqqTYmpSngKjDLMyEA91v",
+        "rfVB6F3ye2Jk7A4M93batfC8PSsXZS5zs2",
+        "rVG7w5sKMRrSNLq6FQq5bTqwBsPeSMv1r",
+        "rLXNm6PRhX8L45Sh84FbKgAAcqjDQnLQPC",
+        "rGhcNUwGp9GgYPpsQnsgsKesd9iZxatrdV",
+        "rztRwTtRjHTEjpvYnUutp1LsjmwUEtrcW",
+        "rGxtGvhdgnAwZkhKG4H86wfVBee55NMUkn",
+        "rHNAije1mSJJ1FBPGxuxeWaGpfnVzErEmH",
+        "rsSt98msArxEP4hWJMtZVJLkRYN8jXQkK3",
+        "rNYvv7MTk1uib3ocDzDsjHmJgLnu6wN4RZ",
+        "rKuFwgbou6oeGGe1b7mgB7vwZFUcPShMuZ"
       ],
       "txTypeDistribution": {
-        "Payment": 3571,
-        "NFTokenMint": 532,
-        "NFTokenBurn": 366
+        "Payment": 6179,
+        "NFTokenMint": 912,
+        "NFTokenBurn": 716
       },
       "hourlyTxCounts": [
         414,
@@ -8391,15 +8423,15 @@
         371,
         402,
         380,
-        24,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        398,
+        437,
+        408,
+        374,
+        424,
+        416,
+        371,
+        388,
+        146,
         0,
         0,
         0,
@@ -8409,7 +8441,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 61,
       "validatorCount": 56,
-      "lastSeq": 8667861
+      "lastSeq": 8677812
     }
   },
   "firstSeen": {
@@ -13125,6 +13157,28 @@
     "rfTgTASdTUVcuUpVPiutiBMkVXtLA6uU6V": "2026-12-06",
     "rg3j9svJBefRFEbvuAFrJ42jJM46x4BVF": "2026-12-06",
     "rGdnAfuv14jw3hp7hCgV2TxSd58aYtkyWm": "2026-12-06",
-    "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o": "2026-12-06"
+    "rf9Cv5662US2PjeFGSZSizGA7UUS91t79o": "2026-12-06",
+    "rLbQmhyC3GkUbBj7jdN2hbiXnUs3GazVSu": "2026-12-06",
+    "rLCW2vQ7mxPTggdTNWK2ZorH9KqrdS8k9y": "2026-12-06",
+    "rD9LaW5h5AeGoHsPARWNegfZs3XpeNrv9w": "2026-12-06",
+    "rJNBxuus1TjCq3pikYUsKUXXwyBsJqQAt9": "2026-12-06",
+    "rscWPz4aA4GtQKH5tYvVFwteiSSjTjounC": "2026-12-06",
+    "rs3YdBLJHFGhcPKtbMwQgkbrpo1YjyajTP": "2026-12-06",
+    "rPrV3LvaJSf6biS17EEJeZEF6VCQrKtAMz": "2026-12-06",
+    "rfN3nNC3E5YbhQHZxBPaS2s3oAUMPbYUC3": "2026-12-06",
+    "raLUvYnvvDh1vJMvBsfkQ2ZmDDwXAQyy2R": "2026-12-06",
+    "rN6NtUHFhNdE8RSHBjGnnpVwBCFh5dLDye": "2026-12-06",
+    "rhrHKKLmnkKcbEngboePZTEapodfagaqmq": "2026-12-06",
+    "rar7o6NAgW7mPAAAvPpqarwfqZJCM4Anoh": "2026-12-06",
+    "rBff21ix7w9ChSqqTYmpSngKjDLMyEA91v": "2026-12-06",
+    "rfVB6F3ye2Jk7A4M93batfC8PSsXZS5zs2": "2026-12-06",
+    "rVG7w5sKMRrSNLq6FQq5bTqwBsPeSMv1r": "2026-12-06",
+    "rLXNm6PRhX8L45Sh84FbKgAAcqjDQnLQPC": "2026-12-06",
+    "rGhcNUwGp9GgYPpsQnsgsKesd9iZxatrdV": "2026-12-06",
+    "rztRwTtRjHTEjpvYnUutp1LsjmwUEtrcW": "2026-12-06",
+    "rGxtGvhdgnAwZkhKG4H86wfVBee55NMUkn": "2026-12-06",
+    "rHNAije1mSJJ1FBPGxuxeWaGpfnVzErEmH": "2026-12-06",
+    "rNYvv7MTk1uib3ocDzDsjHmJgLnu6wN4RZ": "2026-12-06",
+    "rKuFwgbou6oeGGe1b7mgB7vwZFUcPShMuZ": "2026-12-06"
   }
 }
