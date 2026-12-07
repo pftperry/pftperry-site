@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T01:20:50.132Z",
+  "lastUpdated": "2026-12-07T10:02:02.603Z",
   "days": {
     "2026-09-07": {
       "txCount": 9832,
@@ -8351,8 +8351,8 @@
       "lastSeq": 8677812
     },
     "2026-12-07": {
-      "txCount": 485,
-      "activeWallets": 32,
+      "txCount": 3005,
+      "activeWallets": 39,
       "walletAddresses": [
         "rLbQmhyC3GkUbBj7jdN2hbiXnUs3GazVSu",
         "rfTgTASdTUVcuUpVPiutiBMkVXtLA6uU6V",
@@ -8385,25 +8385,32 @@
         "raPf9vf22NDqYEtfkFVZ2YwyTddcLGguhL",
         "rJ7fDGECo1nAtvKZSyM3ZxCmyCAYZQHDdj",
         "rLjXD47a7ZNsj7uBbdWiSVfvHBBvTuiDsN",
-        "rLCW2vQ7mxPTggdTNWK2ZorH9KqrdS8k9y"
+        "rLCW2vQ7mxPTggdTNWK2ZorH9KqrdS8k9y",
+        "rsS2Y6CK9dz9dVFjJvRyD2gBdoLPqjaXRZ",
+        "rU34iQHzzEeMcue21DrWrG89zdPGHpF8DJ",
+        "rKVuRtCUdWKve5JKPKVt8pSiYPeMsFsWrL",
+        "r9VFPpdfg8bJX9U46iXTcHBTUyDVNA75co",
+        "r31q6HGNeXf3Ee8Sc3eCkatmoy38Y3UMkE",
+        "r474h2ASxUYfUsJA7BLg1WRT6ziRdLUJMZ",
+        "r3PEU7tRW9mbh8jyJPzFpzuFa7HV175tdh"
       ],
       "txTypeDistribution": {
-        "Payment": 418,
-        "NFTokenMint": 46,
-        "NFTokenBurn": 21
+        "Payment": 2612,
+        "NFTokenMint": 216,
+        "NFTokenBurn": 177
       },
       "hourlyTxCounts": [
         361,
-        124,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        354,
+        268,
+        254,
+        260,
+        253,
+        274,
+        275,
+        329,
+        374,
+        3,
         0,
         0,
         0,
@@ -8422,7 +8429,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 60,
       "validatorCount": 56,
-      "lastSeq": 8684862
+      "lastSeq": 8695203
     }
   },
   "firstSeen": {
@@ -13161,6 +13168,12 @@
     "rHNAije1mSJJ1FBPGxuxeWaGpfnVzErEmH": "2026-12-06",
     "rNYvv7MTk1uib3ocDzDsjHmJgLnu6wN4RZ": "2026-12-06",
     "rKuFwgbou6oeGGe1b7mgB7vwZFUcPShMuZ": "2026-12-06",
-    "rhyB6duvji3PHFtUeqBvZ6PXUAQBgdoUFk": "2026-12-07"
+    "rhyB6duvji3PHFtUeqBvZ6PXUAQBgdoUFk": "2026-12-07",
+    "rU34iQHzzEeMcue21DrWrG89zdPGHpF8DJ": "2026-12-07",
+    "rKVuRtCUdWKve5JKPKVt8pSiYPeMsFsWrL": "2026-12-07",
+    "r9VFPpdfg8bJX9U46iXTcHBTUyDVNA75co": "2026-12-07",
+    "r31q6HGNeXf3Ee8Sc3eCkatmoy38Y3UMkE": "2026-12-07",
+    "r474h2ASxUYfUsJA7BLg1WRT6ziRdLUJMZ": "2026-12-07",
+    "r3PEU7tRW9mbh8jyJPzFpzuFa7HV175tdh": "2026-12-07"
   }
 }
