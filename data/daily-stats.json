@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T13:34:24.325Z",
+  "lastUpdated": "2026-12-17T18:44:28.179Z",
   "days": {
     "2026-09-13": {
       "txCount": 9500,
@@ -8263,7 +8263,7 @@
       "lastSeq": 8962171
     },
     "2026-12-17": {
-      "txCount": 3672,
+      "txCount": 5089,
       "activeWallets": 39,
       "walletAddresses": [
         "rEfLzpTSXqyq6V151hhMR2rzSun5yCArki",
@@ -8307,9 +8307,9 @@
         "rEdDZBatALhcnghYf9rWG1F9RafkwciYkP"
       ],
       "txTypeDistribution": {
-        "Payment": 3192,
-        "NFTokenBurn": 318,
-        "NFTokenMint": 162
+        "Payment": 4489,
+        "NFTokenBurn": 375,
+        "NFTokenMint": 225
       },
       "hourlyTxCounts": [
         283,
@@ -8325,12 +8325,12 @@
         264,
         272,
         281,
-        142,
-        0,
-        0,
-        0,
-        0,
-        0,
+        266,
+        276,
+        258,
+        267,
+        272,
+        220,
         0,
         0,
         0,
@@ -8339,9 +8339,9 @@
       ],
       "tps": 0.09,
       "avgFee": "0.00001000",
-      "nodeCount": 65,
+      "nodeCount": 62,
       "validatorCount": 58,
-      "lastSeq": 8984829
+      "lastSeq": 8990980
     }
   },
   "firstSeen": {
