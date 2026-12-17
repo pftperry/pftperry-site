@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T06:22:20.424Z",
+  "lastUpdated": "2026-12-17T13:34:24.325Z",
   "days": {
     "2026-09-13": {
       "txCount": 9500,
@@ -8263,8 +8263,8 @@
       "lastSeq": 8962171
     },
     "2026-12-17": {
-      "txCount": 1699,
-      "activeWallets": 32,
+      "txCount": 3672,
+      "activeWallets": 39,
       "walletAddresses": [
         "rEfLzpTSXqyq6V151hhMR2rzSun5yCArki",
         "rUD85JRBVnVKeGgq7PfwFEnF2Rt3qs7LNS",
@@ -8297,12 +8297,19 @@
         "rncAsR3KHL975LsuK4mzFc5Xjui43ZqdGy",
         "r4r816BguZt9pjBXP57PTKrCQc8y5jScDd",
         "rUZBBtVd9xid6hY92g2p8YgyX5F9yo9pUH",
-        "rMdK9bzgNFLQXW1d6ZVdxr8KXMCpowhtfM"
+        "rMdK9bzgNFLQXW1d6ZVdxr8KXMCpowhtfM",
+        "rMHYC4AZLfaXUaRvqdKvNPRDShV6yzWo3j",
+        "rsJo1SzcRfmJRgPBcirH18mJ7GgHrvRAnb",
+        "rHGBvsw9r1YXbpZn6HWn7fdWjqYdYQHJXB",
+        "rKvpviiWxzQB45frvEzKFGd91WVFkctuoJ",
+        "rwSMT5UAeW427v9pg3rfN7gez2gjKDZqw1",
+        "r9tmT2Q4NasxAXRbzyfZEyHQsV3WX6JFFJ",
+        "rEdDZBatALhcnghYf9rWG1F9RafkwciYkP"
       ],
       "txTypeDistribution": {
-        "Payment": 1514,
-        "NFTokenBurn": 111,
-        "NFTokenMint": 74
+        "Payment": 3192,
+        "NFTokenBurn": 318,
+        "NFTokenMint": 162
       },
       "hourlyTxCounts": [
         283,
@@ -8311,14 +8318,14 @@
         253,
         254,
         277,
-        94,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        275,
+        280,
+        279,
+        274,
+        264,
+        272,
+        281,
+        142,
         0,
         0,
         0,
@@ -8334,7 +8341,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 65,
       "validatorCount": 58,
-      "lastSeq": 8976275
+      "lastSeq": 8984829
     }
   },
   "firstSeen": {
@@ -13206,6 +13213,13 @@
     "rncAsR3KHL975LsuK4mzFc5Xjui43ZqdGy": "2026-12-17",
     "r4r816BguZt9pjBXP57PTKrCQc8y5jScDd": "2026-12-17",
     "rUZBBtVd9xid6hY92g2p8YgyX5F9yo9pUH": "2026-12-17",
-    "rMdK9bzgNFLQXW1d6ZVdxr8KXMCpowhtfM": "2026-12-17"
+    "rMdK9bzgNFLQXW1d6ZVdxr8KXMCpowhtfM": "2026-12-17",
+    "rMHYC4AZLfaXUaRvqdKvNPRDShV6yzWo3j": "2026-12-17",
+    "rsJo1SzcRfmJRgPBcirH18mJ7GgHrvRAnb": "2026-12-17",
+    "rHGBvsw9r1YXbpZn6HWn7fdWjqYdYQHJXB": "2026-12-17",
+    "rKvpviiWxzQB45frvEzKFGd91WVFkctuoJ": "2026-12-17",
+    "rwSMT5UAeW427v9pg3rfN7gez2gjKDZqw1": "2026-12-17",
+    "r9tmT2Q4NasxAXRbzyfZEyHQsV3WX6JFFJ": "2026-12-17",
+    "rEdDZBatALhcnghYf9rWG1F9RafkwciYkP": "2026-12-17"
   }
 }
