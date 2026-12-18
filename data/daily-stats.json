@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T14:11:03.674Z",
+  "lastUpdated": "2026-12-18T19:05:44.603Z",
   "days": {
     "2026-09-14": {
       "txCount": 9018,
@@ -8251,8 +8251,8 @@
       "lastSeq": 8995592
     },
     "2026-12-18": {
-      "txCount": 4599,
-      "activeWallets": 36,
+      "txCount": 5910,
+      "activeWallets": 40,
       "walletAddresses": [
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
         "rUZBBtVd9xid6hY92g2p8YgyX5F9yo9pUH",
@@ -8289,12 +8289,16 @@
         "rnURt5MLxnvzy662xW3mjtjnp3SXchJt2m",
         "r9gpPrmEu9kcpZhUdMikgXJUPQQP69KMZ4",
         "rJu1p1M4wsVcomd9TqC7B3mEsAZ6tFLegC",
-        "rD5SR3UEvaqaUhAsd5yTDgGFnLXxmKDiH"
+        "rD5SR3UEvaqaUhAsd5yTDgGFnLXxmKDiH",
+        "rBqXinM6hooRj5f6e4SXFFn4jmbjUrp6wN",
+        "rDLqgXh8haVoiorcGzpdq3rPJ676cM5yZ1",
+        "rNudTeJ4uEsit8ygcfRmu8KjZcUd1YZx2c",
+        "rGsv2A8ZYB2ybAc9qcd23zZ8gpewqN2nqE"
       ],
       "txTypeDistribution": {
-        "Payment": 3909,
-        "NFTokenMint": 378,
-        "NFTokenBurn": 312
+        "Payment": 5074,
+        "NFTokenMint": 438,
+        "NFTokenBurn": 398
       },
       "hourlyTxCounts": [
         273,
@@ -8311,12 +8315,12 @@
         304,
         326,
         325,
-        41,
-        0,
-        0,
-        0,
-        0,
-        0,
+        287,
+        279,
+        246,
+        254,
+        266,
+        20,
         0,
         0,
         0,
@@ -8326,7 +8330,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 64,
       "validatorCount": 58,
-      "lastSeq": 9014099
+      "lastSeq": 9019953
     }
   },
   "firstSeen": {
@@ -13214,6 +13218,10 @@
     "rnURt5MLxnvzy662xW3mjtjnp3SXchJt2m": "2026-12-18",
     "r9gpPrmEu9kcpZhUdMikgXJUPQQP69KMZ4": "2026-12-18",
     "rJu1p1M4wsVcomd9TqC7B3mEsAZ6tFLegC": "2026-12-18",
-    "rD5SR3UEvaqaUhAsd5yTDgGFnLXxmKDiH": "2026-12-18"
+    "rD5SR3UEvaqaUhAsd5yTDgGFnLXxmKDiH": "2026-12-18",
+    "rBqXinM6hooRj5f6e4SXFFn4jmbjUrp6wN": "2026-12-18",
+    "rDLqgXh8haVoiorcGzpdq3rPJ676cM5yZ1": "2026-12-18",
+    "rNudTeJ4uEsit8ygcfRmu8KjZcUd1YZx2c": "2026-12-18",
+    "rGsv2A8ZYB2ybAc9qcd23zZ8gpewqN2nqE": "2026-12-18"
   }
 }
