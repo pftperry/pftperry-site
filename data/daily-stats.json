@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T12:16:12.220Z",
+  "lastUpdated": "2026-12-22T19:30:31.616Z",
   "days": {
     "2026-09-18": {
       "txCount": 9544,
@@ -8181,8 +8181,8 @@
       "lastSeq": 9111120
     },
     "2026-12-22": {
-      "txCount": 3302,
-      "activeWallets": 26,
+      "txCount": 5315,
+      "activeWallets": 47,
       "walletAddresses": [
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
         "rHLXMZSZTWv481gaGE5eFMQxBhHQ3YkcU2",
@@ -8209,12 +8209,33 @@
         "rPRSR1YPogSv9C9xGdVdu3Hxr6CWRy3Tnx",
         "rJU6vx8vqCbu1PWdPuVkJE4M7KfqL7GtBU",
         "rwZrpc1Me3uwoak2ZhMuurpkkQmaw3qvta",
-        "rQp788K8gkBYqz9XpV7JTpLtndPCGoivTR"
+        "rQp788K8gkBYqz9XpV7JTpLtndPCGoivTR",
+        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf",
+        "rsm4H6JbPGB7o9P5mVQZxhzKBXs2iv88cn",
+        "rNyttpVo8S1wFceyVdiXyU5Tgbb78TNmzn",
+        "rfmdkPTQSXnu3qVW7ib85BE6ixkfeXEgMB",
+        "rE21bSNSTziZ7bZ4fzGJxHmZ8KHyQm5vFv",
+        "raa9hPL4Q4RYCfXADSjfkuo4jaTwwPWbpP",
+        "rQhV9rE7cs5zgFZohjVjjbwqcMkwpLb9rE",
+        "rKjozZiA9Yi97eHefiKZppxCcX3wEDkf4u",
+        "rfLJ4ZRnqmGFLAcMvCD56nKGbjpdTJmMqo",
+        "rnQX8qQNioZzmCfrTG6d5d4cwfAuWRhSyB",
+        "rKbEFHVAQ5JM2LTyrbYUr4cvSUcDKLzXqF",
+        "raL2kvboRVC7Q1pm7C9VvhJuXK4M1FGwzd",
+        "rUwWrJqaeAMn5f721LPW7Dqsshaw7YtTXt",
+        "rpi6tHw9Yzm8hwZFTkz7w4PoqK8SfvMARa",
+        "rnFC8oUEDq2yV7F62nQBYftDbm7BNqFfJB",
+        "rPJ3VzY3jiKk2FwGMSYYzshwVC7AL41jE2",
+        "rPvj8ASok1oS5yE7LveUdymmbT6HE7VnRF",
+        "rJTsXpBR5h88YeYmnE75sWeWCS5MhcAc2i",
+        "r99mDmJruqetWN5W26Cv9mYeSbE7y2rwh2",
+        "r9i5mbEPut97hu9jUqfmavzr6GSZQ3QuLv",
+        "rnD1X2rbFR9DqwMKeqmssoH8HiV2YSfCuL"
       ],
       "txTypeDistribution": {
-        "Payment": 3039,
-        "NFTokenBurn": 149,
-        "NFTokenMint": 114
+        "Payment": 4839,
+        "NFTokenBurn": 282,
+        "NFTokenMint": 194
       },
       "hourlyTxCounts": [
         284,
@@ -8229,14 +8250,14 @@
         265,
         265,
         258,
-        71,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        266,
+        263,
+        271,
+        271,
+        277,
+        299,
+        276,
+        161,
         0,
         0,
         0,
@@ -8244,9 +8265,9 @@
       ],
       "tps": 0.09,
       "avgFee": "0.00001000",
-      "nodeCount": 65,
+      "nodeCount": 66,
       "validatorCount": 58,
-      "lastSeq": 9126062
+      "lastSeq": 9134658
     }
   },
   "firstSeen": {
@@ -13176,6 +13197,10 @@
     "rsodQZrdKPB5UG4efASmbk1Nz8o9zWf3Np": "2026-12-22",
     "rPRSR1YPogSv9C9xGdVdu3Hxr6CWRy3Tnx": "2026-12-22",
     "rJU6vx8vqCbu1PWdPuVkJE4M7KfqL7GtBU": "2026-12-22",
-    "rQp788K8gkBYqz9XpV7JTpLtndPCGoivTR": "2026-12-22"
+    "rQp788K8gkBYqz9XpV7JTpLtndPCGoivTR": "2026-12-22",
+    "rJTsXpBR5h88YeYmnE75sWeWCS5MhcAc2i": "2026-12-22",
+    "r99mDmJruqetWN5W26Cv9mYeSbE7y2rwh2": "2026-12-22",
+    "r9i5mbEPut97hu9jUqfmavzr6GSZQ3QuLv": "2026-12-22",
+    "rnD1X2rbFR9DqwMKeqmssoH8HiV2YSfCuL": "2026-12-22"
   }
 }
