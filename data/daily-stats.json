@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T03:50:57.411Z",
+  "lastUpdated": "2026-12-23T11:01:45.074Z",
   "days": {
     "2026-09-19": {
       "txCount": 9629,
@@ -8178,8 +8178,8 @@
       "lastSeq": 9139930
     },
     "2026-12-23": {
-      "txCount": 1119,
-      "activeWallets": 28,
+      "txCount": 3179,
+      "activeWallets": 30,
       "walletAddresses": [
         "r9i5mbEPut97hu9jUqfmavzr6GSZQ3QuLv",
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
@@ -8208,26 +8208,28 @@
         "rDUX1bbrAHc2UUtcGGgGGai22Q2kcfSqXG",
         "raK112mJbGncsFN11bEEMUF4Z7ucjSiRVs",
         "rsq1M8SWDJPvsPPvqXnD7KcXiNGvXk8EGY",
-        "r3RYXk7wvtNcCojZUw8xgQfBMnbQUFDLXB"
+        "r3RYXk7wvtNcCojZUw8xgQfBMnbQUFDLXB",
+        "rGAaFvyYSLmAGZquPhV8oM6pAzswy8N68p",
+        "rhkeETxqatSHhPyib6rwyg1cxbExQYPwKY"
       ],
       "txTypeDistribution": {
-        "Payment": 1029,
-        "NFTokenMint": 48,
-        "NFTokenBurn": 42
+        "Payment": 2892,
+        "NFTokenMint": 118,
+        "NFTokenBurn": 169
       },
       "hourlyTxCounts": [
         285,
         290,
         303,
-        241,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        286,
+        277,
+        281,
+        271,
+        297,
+        290,
+        303,
+        295,
+        1,
         0,
         0,
         0,
@@ -8243,9 +8245,9 @@
       ],
       "tps": 0.09,
       "avgFee": "0.00001000",
-      "nodeCount": 65,
+      "nodeCount": 64,
       "validatorCount": 58,
-      "lastSeq": 9144591
+      "lastSeq": 9153123
     }
   },
   "firstSeen": {
@@ -13184,6 +13186,8 @@
     "rDUX1bbrAHc2UUtcGGgGGai22Q2kcfSqXG": "2026-12-23",
     "raK112mJbGncsFN11bEEMUF4Z7ucjSiRVs": "2026-12-23",
     "rsq1M8SWDJPvsPPvqXnD7KcXiNGvXk8EGY": "2026-12-23",
-    "r3RYXk7wvtNcCojZUw8xgQfBMnbQUFDLXB": "2026-12-23"
+    "r3RYXk7wvtNcCojZUw8xgQfBMnbQUFDLXB": "2026-12-23",
+    "rGAaFvyYSLmAGZquPhV8oM6pAzswy8N68p": "2026-12-23",
+    "rhkeETxqatSHhPyib6rwyg1cxbExQYPwKY": "2026-12-23"
   }
 }
