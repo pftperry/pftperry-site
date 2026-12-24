@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T09:44:07.731Z",
+  "lastUpdated": "2026-12-24T16:55:17.952Z",
   "days": {
     "2026-09-20": {
       "txCount": 9641,
@@ -8159,8 +8159,8 @@
       "lastSeq": 9166963
     },
     "2026-12-24": {
-      "txCount": 2588,
-      "activeWallets": 24,
+      "txCount": 4480,
+      "activeWallets": 27,
       "walletAddresses": [
         "rhkeETxqatSHhPyib6rwyg1cxbExQYPwKY",
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
@@ -8185,12 +8185,15 @@
         "rsvSdyPr1Pw1Jwt3ZkhxpUFaE6fhUkzYeS",
         "rKuPUr4rFyHgtFuxXFLbAEocpwMTGgL84p",
         "rpk7wy59ti4Lbmi2jStQF6WPotddXaxgpF",
-        "rKTFGHVo7Qtc3y22DCfPBFdAnYGZeHtxLR"
+        "rKTFGHVo7Qtc3y22DCfPBFdAnYGZeHtxLR",
+        "rJ1nMTiTjM32n3n2GFXiwZFrKF7bVntviS",
+        "rN3H6GWRwNWQWT8C2ka26emnFaMx78hRLd",
+        "rKCc51cxJQ9eaXSRGbNfFH1CMYD5dUikWN"
       ],
       "txTypeDistribution": {
-        "Payment": 2408,
-        "NFTokenBurn": 104,
-        "NFTokenMint": 76
+        "Payment": 4159,
+        "NFTokenBurn": 173,
+        "NFTokenMint": 148
       },
       "hourlyTxCounts": [
         274,
@@ -8202,14 +8205,14 @@
         259,
         258,
         285,
-        198,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        277,
+        274,
+        280,
+        267,
+        259,
+        262,
+        251,
+        220,
         0,
         0,
         0,
@@ -8222,7 +8225,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 64,
       "validatorCount": 58,
-      "lastSeq": 9180165
+      "lastSeq": 9188705
     }
   },
   "firstSeen": {
@@ -13167,6 +13170,9 @@
     "rw86mYE5X7z8t5FsAGZXdR758s9hoPVXeH": "2026-12-23",
     "rKuPUr4rFyHgtFuxXFLbAEocpwMTGgL84p": "2026-12-24",
     "rpk7wy59ti4Lbmi2jStQF6WPotddXaxgpF": "2026-12-24",
-    "rKTFGHVo7Qtc3y22DCfPBFdAnYGZeHtxLR": "2026-12-24"
+    "rKTFGHVo7Qtc3y22DCfPBFdAnYGZeHtxLR": "2026-12-24",
+    "rJ1nMTiTjM32n3n2GFXiwZFrKF7bVntviS": "2026-12-24",
+    "rN3H6GWRwNWQWT8C2ka26emnFaMx78hRLd": "2026-12-24",
+    "rKCc51cxJQ9eaXSRGbNfFH1CMYD5dUikWN": "2026-12-24"
   }
 }
