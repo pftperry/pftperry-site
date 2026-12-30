@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:27:46.532Z",
+  "lastUpdated": "2026-12-30T15:24:56.069Z",
   "days": {
     "2026-09-26": {
       "txCount": 9262,
@@ -7992,8 +7992,8 @@
       "lastSeq": 9334388
     },
     "2026-12-30": {
-      "txCount": 1951,
-      "activeWallets": 16,
+      "txCount": 4096,
+      "activeWallets": 21,
       "walletAddresses": [
         "r3HYGpesVSH3TvpMiZrxfbvH4Eo4Kycwwq",
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
@@ -8010,12 +8010,17 @@
         "rNCNom55PyRJWnacqdPkhpskbYCvMMj97n",
         "r4B1WmnkdDANH8XhdccWowc6pBvmCN5vkN",
         "rhyB6duvji3PHFtUeqBvZ6PXUAQBgdoUFk",
-        "rha9zqzdZrSAf2ecNewF8jGLzLyK8Tsr2Y"
+        "rha9zqzdZrSAf2ecNewF8jGLzLyK8Tsr2Y",
+        "rnzm8GVPqwMtoDKr7q2jGYHgjVozec4M3U",
+        "rrARAhKXqkddKS9nG4mbwKhyQPjwvMuJE",
+        "rKRxyzpfTGipAfYo7tA8tt5i8Ftbma3ZxU",
+        "rBWS2Sj8wzzNUJoLDyp2fpoK4M4jUjZECx",
+        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf"
       ],
       "txTypeDistribution": {
-        "Payment": 1835,
-        "NFTokenBurn": 44,
-        "NFTokenMint": 72
+        "Payment": 3847,
+        "NFTokenBurn": 92,
+        "NFTokenMint": 157
       },
       "hourlyTxCounts": [
         287,
@@ -8025,15 +8030,15 @@
         255,
         265,
         265,
-        127,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        284,
+        287,
+        254,
+        269,
+        287,
+        286,
+        263,
+        246,
+        96,
         0,
         0,
         0,
@@ -8047,7 +8052,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 62,
       "validatorCount": 56,
-      "lastSeq": 9348842
+      "lastSeq": 9358301
     }
   },
   "firstSeen": {
@@ -13035,6 +13040,10 @@
     "r4B1WmnkdDANH8XhdccWowc6pBvmCN5vkN": "2026-12-29",
     "rLig1EfXXTuCY2JZRqEajNWMdotmyubLGH": "2026-12-29",
     "rfCvYrxmmss2E1aj1BF63NQWrZDU7sJ82W": "2026-12-30",
-    "rNZcaMLvWzhikUWL9dAvV1vRxGuC9qouwi": "2026-12-30"
+    "rNZcaMLvWzhikUWL9dAvV1vRxGuC9qouwi": "2026-12-30",
+    "rnzm8GVPqwMtoDKr7q2jGYHgjVozec4M3U": "2026-12-30",
+    "rrARAhKXqkddKS9nG4mbwKhyQPjwvMuJE": "2026-12-30",
+    "rKRxyzpfTGipAfYo7tA8tt5i8Ftbma3ZxU": "2026-12-30",
+    "rBWS2Sj8wzzNUJoLDyp2fpoK4M4jUjZECx": "2026-12-30"
   }
 }
