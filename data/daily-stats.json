@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T15:24:56.069Z",
+  "lastUpdated": "2026-12-30T21:30:44.727Z",
   "days": {
     "2026-09-26": {
       "txCount": 9262,
@@ -7992,8 +7992,8 @@
       "lastSeq": 9334388
     },
     "2026-12-30": {
-      "txCount": 4096,
-      "activeWallets": 21,
+      "txCount": 5762,
+      "activeWallets": 24,
       "walletAddresses": [
         "r3HYGpesVSH3TvpMiZrxfbvH4Eo4Kycwwq",
         "r9k51cJFVaYRST5vMUsdokiYcwdpQdUJGR",
@@ -8015,12 +8015,16 @@
         "rrARAhKXqkddKS9nG4mbwKhyQPjwvMuJE",
         "rKRxyzpfTGipAfYo7tA8tt5i8Ftbma3ZxU",
         "rBWS2Sj8wzzNUJoLDyp2fpoK4M4jUjZECx",
-        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf"
+        "rKF7zToDECjwtYZAM3JLrdQDto9fvTbQSf",
+        "rabur5UhhWjbXUcZQsRr2SsRqVitJd8ych",
+        "rMnQnVqobLC6XL8BFC4zx4Vz4gmTSmHukW",
+        "r4XLZKYK63z4zW8ttKzgy8NVW1Noa1pRwj"
       ],
       "txTypeDistribution": {
-        "Payment": 3847,
-        "NFTokenBurn": 92,
-        "NFTokenMint": 157
+        "Payment": 5378,
+        "NFTokenBurn": 171,
+        "NFTokenMint": 211,
+        "UNLModify": 2
       },
       "hourlyTxCounts": [
         287,
@@ -8038,13 +8042,13 @@
         286,
         263,
         246,
-        96,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        248,
+        259,
+        256,
+        284,
+        283,
+        293,
+        139,
         0,
         0
       ],
@@ -8052,7 +8056,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 62,
       "validatorCount": 56,
-      "lastSeq": 9358301
+      "lastSeq": 9365582
     }
   },
   "firstSeen": {
@@ -13044,6 +13048,8 @@
     "rnzm8GVPqwMtoDKr7q2jGYHgjVozec4M3U": "2026-12-30",
     "rrARAhKXqkddKS9nG4mbwKhyQPjwvMuJE": "2026-12-30",
     "rKRxyzpfTGipAfYo7tA8tt5i8Ftbma3ZxU": "2026-12-30",
-    "rBWS2Sj8wzzNUJoLDyp2fpoK4M4jUjZECx": "2026-12-30"
+    "rBWS2Sj8wzzNUJoLDyp2fpoK4M4jUjZECx": "2026-12-30",
+    "rabur5UhhWjbXUcZQsRr2SsRqVitJd8ych": "2026-12-30",
+    "rMnQnVqobLC6XL8BFC4zx4Vz4gmTSmHukW": "2026-12-30"
   }
 }
