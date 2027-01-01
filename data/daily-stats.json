@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T10:32:46.938Z",
+  "lastUpdated": "2027-01-01T18:38:47.061Z",
   "days": {
     "2026-09-28": {
       "txCount": 8356,
@@ -7938,8 +7938,8 @@
       "lastSeq": 9395199
     },
     "2027-01-01": {
-      "txCount": 2837,
-      "activeWallets": 16,
+      "txCount": 4975,
+      "activeWallets": 20,
       "walletAddresses": [
         "rfCvYrxmmss2E1aj1BF63NQWrZDU7sJ82W",
         "rf4RkHQz2jz3BQ1bTrjSMb9ASmHgN7bp5a",
@@ -7956,12 +7956,16 @@
         "rabur5UhhWjbXUcZQsRr2SsRqVitJd8ych",
         "r9i2N9E9yRbwDMPq7KkYrJjBJHe2wgbwCc",
         "rPokuG9bsApLyknCiBWJMcmTaJBwppY7fB",
-        "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD"
+        "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD",
+        "rJL2DJBdJTRFXyLppr88LTrAQySTYqj4Ki",
+        "rGVsHKctQtwBSkUEkg9jJqXFGwgbeGFJxr",
+        "rGuvbbSmzsQXkwYb5YQDza32zpPdiEYVzU",
+        "rBiq7mHX6Yg1UaGQVpkx2HmNmtqHDiM3Eo"
       ],
       "txTypeDistribution": {
-        "NFTokenMint": 86,
-        "Payment": 2616,
-        "NFTokenBurn": 135
+        "NFTokenMint": 158,
+        "Payment": 4581,
+        "NFTokenBurn": 236
       },
       "hourlyTxCounts": [
         274,
@@ -7974,15 +7978,15 @@
         284,
         278,
         261,
-        134,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        247,
+        283,
+        237,
+        257,
+        247,
+        277,
+        284,
+        274,
+        166,
         0,
         0,
         0,
@@ -7993,7 +7997,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 56,
       "validatorCount": 56,
-      "lastSeq": 9409673
+      "lastSeq": 9419302
     }
   },
   "firstSeen": {
@@ -12993,6 +12997,10 @@
     "rQU48Kqff5LQg63aGgtZHmFKstsbnZck8n": "2026-12-31",
     "r9i2N9E9yRbwDMPq7KkYrJjBJHe2wgbwCc": "2027-01-01",
     "rPokuG9bsApLyknCiBWJMcmTaJBwppY7fB": "2027-01-01",
-    "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD": "2027-01-01"
+    "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD": "2027-01-01",
+    "rJL2DJBdJTRFXyLppr88LTrAQySTYqj4Ki": "2027-01-01",
+    "rGVsHKctQtwBSkUEkg9jJqXFGwgbeGFJxr": "2027-01-01",
+    "rGuvbbSmzsQXkwYb5YQDza32zpPdiEYVzU": "2027-01-01",
+    "rBiq7mHX6Yg1UaGQVpkx2HmNmtqHDiM3Eo": "2027-01-01"
   }
 }
