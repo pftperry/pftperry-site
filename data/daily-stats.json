@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T02:57:47.756Z",
+  "lastUpdated": "2027-01-01T10:32:46.938Z",
   "days": {
     "2026-09-28": {
       "txCount": 8356,
@@ -7938,8 +7938,8 @@
       "lastSeq": 9395199
     },
     "2027-01-01": {
-      "txCount": 794,
-      "activeWallets": 13,
+      "txCount": 2837,
+      "activeWallets": 16,
       "walletAddresses": [
         "rfCvYrxmmss2E1aj1BF63NQWrZDU7sJ82W",
         "rf4RkHQz2jz3BQ1bTrjSMb9ASmHgN7bp5a",
@@ -7953,25 +7953,28 @@
         "rrARAhKXqkddKS9nG4mbwKhyQPjwvMuJE",
         "rMnQnVqobLC6XL8BFC4zx4Vz4gmTSmHukW",
         "rnzm8GVPqwMtoDKr7q2jGYHgjVozec4M3U",
-        "rabur5UhhWjbXUcZQsRr2SsRqVitJd8ych"
+        "rabur5UhhWjbXUcZQsRr2SsRqVitJd8ych",
+        "r9i2N9E9yRbwDMPq7KkYrJjBJHe2wgbwCc",
+        "rPokuG9bsApLyknCiBWJMcmTaJBwppY7fB",
+        "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD"
       ],
       "txTypeDistribution": {
-        "NFTokenMint": 16,
-        "Payment": 715,
-        "NFTokenBurn": 63
+        "NFTokenMint": 86,
+        "Payment": 2616,
+        "NFTokenBurn": 135
       },
       "hourlyTxCounts": [
         274,
         252,
-        268,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        290,
+        264,
+        270,
+        255,
+        275,
+        284,
+        278,
+        261,
+        134,
         0,
         0,
         0,
@@ -7990,7 +7993,7 @@
       "avgFee": "0.00001000",
       "nodeCount": 56,
       "validatorCount": 56,
-      "lastSeq": 9400650
+      "lastSeq": 9409673
     }
   },
   "firstSeen": {
@@ -12987,6 +12990,9 @@
     "rMnQnVqobLC6XL8BFC4zx4Vz4gmTSmHukW": "2026-12-30",
     "rhhkqZ1vVNorpo2EDz5mRSd2t51nLjh6N8": "2026-12-31",
     "rf4RkHQz2jz3BQ1bTrjSMb9ASmHgN7bp5a": "2026-12-31",
-    "rQU48Kqff5LQg63aGgtZHmFKstsbnZck8n": "2026-12-31"
+    "rQU48Kqff5LQg63aGgtZHmFKstsbnZck8n": "2026-12-31",
+    "r9i2N9E9yRbwDMPq7KkYrJjBJHe2wgbwCc": "2027-01-01",
+    "rPokuG9bsApLyknCiBWJMcmTaJBwppY7fB": "2027-01-01",
+    "rnVgCUkxSM7FxeGY9KbHiAdQL3djyHJ2mD": "2027-01-01"
   }
 }
